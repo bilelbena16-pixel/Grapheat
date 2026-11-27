@@ -1,0 +1,11 @@
+LA BOÎTE À POULET — fichiers finaux (icône agrandie de 60 %)
+
+Tous les fichiers sont VECTORISÉS : texte converti en formes, aucune police à installer.
+Formats : .svg (web), .pdf (à privilégier dans Illustrator), .eps (enseignistes, anciens logiciels), .png (2000 px, fond transparent).
+
+sans-tampon/   Badge rond propre : bicolore (rouge + noir), rouge, noir, blanc (pour fonds foncés)
+avec-tampon/   Badge rond avec effet coup de tampon (encre usée, légèrement tourné) : encre rouge, encre noire
+logo-empile/   Logo seul (icône au-dessus du nom) : couleur, inversé (fond noir), noir, rouge, blanc
+
+Couleurs : rouge #E1251B · noir #141414 (encre tampon : rouge #D8231A, noir #1A1A1A)
+Police du nom : Lemon Milk Bold (MARSNEV), épaissie — licence commerciale à acheter avant usage public.
