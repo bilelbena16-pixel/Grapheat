@@ -1,0 +1,2 @@
+Polices sous licence SIL Open Font License 1.1 (Google Fonts) : usage commercial gratuit, y compris dans un logo.
+Source : github.com/google/fonts. Unbounded, Lexend Zetta et Montserrat : instances graisse 800 de la version variable.
