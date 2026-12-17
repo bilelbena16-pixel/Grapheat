@@ -1,0 +1,30 @@
+{
+  "name": "grapheat-motion-3d",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "assets": "bash scripts/prepare_assets.sh",
+    "sound": "python3 scripts/make_sound.py",
+    "studio": "remotion studio",
+    "stills": "for f in 60 102 150 262 340 400 478 600 730; do remotion still GraphEatAd stills/k$f.png --frame=$f --gl=angle; done",
+    "render": "remotion render GraphEatAd out/GRAPHEAT_MOTION_3D.mp4 --gl=angle --codec=h264 --crf=16",
+    "deliver": "mkdir -p \"$HOME/Desktop/PUBGRAPHEAT 2027/CAMPAGNE JANVIER\" && cp out/GRAPHEAT_MOTION_3D.mp4 \"$HOME/Desktop/PUBGRAPHEAT 2027/CAMPAGNE JANVIER/GRAPHEAT_MOTION_3D.mp4\""
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/media": "^4.0.550",
+    "@remotion/motion-blur": "^4.0.550",
+    "@remotion/three": "^4.0.550",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.187.0",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550",
+    "three": "^0.180.0",
+    "typescript": "^7.1.2"
+  }
+}
